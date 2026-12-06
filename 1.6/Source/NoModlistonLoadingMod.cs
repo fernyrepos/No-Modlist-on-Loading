@@ -11,7 +11,7 @@ namespace NoModlistonLoading
     {
         public NoModlistonLoadingMod(ModContentPack pack) : base(pack)
         {
-            new Harmony("NoModlistonLoadingMod").PatchAll();
+            new Harmony("NoModlistonLoadingMod").PatchAll(System.Reflection.Assembly.GetExecutingAssembly());
         }
     }
     [AttributeUsage(AttributeTargets.Class | AttributeTargets.Struct)]
